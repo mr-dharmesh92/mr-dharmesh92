@@ -2,16 +2,18 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Hi,%20I'm%20Dharmesh%20Kumar&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Full%20Stack%20Developer%20%7C%20React%20%C2%B7%20Node.js%20%C2%B7%20MongoDB&descAlignY=52&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=2E9EF7&center=true&vCenter=true&width=600&lines=Building+modern+and+responsive+web+applications;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Turning+ideas+into+real+web+projects;Open+to+Full+Stack+Developer+Internships" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=2E9EF7&center=true&vCenter=true&width=650&lines=Building+modern+and+responsive+web+applications;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Turning+ideas+into+real+web+projects;Learning+Full+Stack+Development;Open+to+Full+Stack+Developer+Internships" alt="Typing SVG" />
 
 <br><br>
 
 <a href="https://www.linkedin.com/in/dharmesh-kumar-20h4" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:dharmeshkchaupal9263@gmail.com">
+
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=dharmeshkchaupal9263@gmail.com" target="_blank">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
+
 <a href="https://github.com/mr-dharmesh92" target="_blank">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
@@ -30,14 +32,14 @@ Hi, I'm **Dharmesh Kumar**, a BCA student and aspiring **Full Stack Developer** 
 
 I focus on creating complete web experiences, from designing clean user interfaces to developing backend APIs and connecting applications with databases.
 
-* 🎓 BCA Student
-* 💻 Aspiring Full Stack Developer
-* ⚛️ Working with React and modern frontend technologies
-* 🛠️ Building backend applications with Node.js and Express
-* 🗄️ Working with MongoDB and database-driven applications
-* 🚀 Interested in building real-world projects
-* 📚 Continuously improving my development and problem-solving skills
-* 🎯 2026 Goal: Get a Full Stack Developer internship / entry-level opportunity
+- 🎓 BCA Student
+- 💻 Aspiring Full Stack Developer
+- ⚛️ Working with React and modern frontend technologies
+- 🛠️ Building backend applications with Node.js and Express
+- 🗄️ Working with MongoDB and MySQL
+- 🚀 Building real-world web development projects
+- 📚 Continuously improving my development and problem-solving skills
+- 🎯 2026 Goal: Get a Full Stack Developer internship / entry-level opportunity
 
 ---
 
@@ -51,6 +53,7 @@ I focus on creating complete web experiences, from designing clean user interfac
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
 </p>
 
 ### ⚙️ Backend
@@ -84,6 +87,7 @@ I focus on creating complete web experiences, from designing clean user interfac
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
 <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
 </p>
 
 ### 🎨 Animation & UI
@@ -91,13 +95,14 @@ I focus on creating complete web experiences, from designing clean user interfac
 <p>
 <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white"/>
 <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black"/>
+<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white"/>
 </p>
 
 ---
 
 # 🚀 Featured Projects
 
-My projects are the main part of my development journey. I focus on building applications that demonstrate practical frontend, backend, database and problem-solving skills.
+My projects are an important part of my development journey. I focus on building applications that demonstrate practical frontend, backend, database and problem-solving skills.
 
 <table>
 <tr>
@@ -106,7 +111,7 @@ My projects are the main part of my development journey. I focus on building app
 
 ## 🛍️ Kids Store
 
-A modern e-commerce frontend for kids' products with responsive design, product browsing and interactive user experience.
+A modern e-commerce frontend for kids' products with responsive design, product browsing and an interactive user experience.
 
 **Tech Stack**
 
@@ -114,15 +119,19 @@ A modern e-commerce frontend for kids' products with responsive design, product 
 
 **Highlights**
 
-* Responsive e-commerce interface
-* Product listing and product details
-* React Router navigation
-* Reusable React components
-* Modern responsive UI
-* GitHub deployment
+- Responsive e-commerce interface
+- Product listing and product details
+- React Router navigation
+- Reusable React components
+- Modern responsive UI
+- Shopping cart functionality
+- GitHub deployment
 
 🔗 **Repository:**
-https://github.com/mr-dharmesh92/kids-store
+
+<a href="https://github.com/mr-dharmesh92/kids-store" target="_blank">
+View Kids Store →
+</a>
 
 </td>
 
@@ -138,12 +147,17 @@ A full-stack application designed to manage mobile showroom operations with fron
 
 **Highlights**
 
-* Full-stack architecture
-* REST API integration
-* MongoDB database connectivity
-* Product management
-* Responsive dashboard
-* Backend API development
+- Full-stack architecture
+- REST API integration
+- MongoDB database connectivity
+- Product management
+- Responsive dashboard
+- Backend API development
+- CRUD operations
+
+<a href="https://github.com/mr-dharmesh92" target="_blank">
+View GitHub Projects →
+</a>
 
 </td>
 
@@ -163,14 +177,17 @@ A beginner-friendly calculator application built to strengthen programming funda
 
 **Concepts**
 
-* Functions
-* Operators
-* Conditional logic
-* User input
-* Basic programming logic
+- Functions
+- Operators
+- Conditional logic
+- User input
+- Basic programming logic
 
 🔗 **Repository:**
-https://github.com/mr-dharmesh92/cpp-calculator-project
+
+<a href="https://github.com/mr-dharmesh92/cpp-calculator-project" target="_blank">
+View C++ Calculator →
+</a>
 
 </td>
 
@@ -186,14 +203,17 @@ A simple interactive console application where users attempt to guess a randomly
 
 **Concepts**
 
-* Random number generation
-* Loops
-* Conditional statements
-* User interaction
-* Logical problem solving
+- Random number generation
+- Loops
+- Conditional statements
+- User interaction
+- Logical problem solving
 
 🔗 **Repository:**
-https://github.com/mr-dharmesh92/cpp-random-number-project
+
+<a href="https://github.com/mr-dharmesh92/cpp-random-number-project" target="_blank">
+View Number Guessing Game →
+</a>
 
 </td>
 
@@ -213,14 +233,17 @@ A simple task management application created to practice data handling and progr
 
 **Concepts**
 
-* Functions
-* Data handling
-* Loops
-* Menu-driven programming
-* CRUD-style operations
+- Functions
+- Data handling
+- Loops
+- Menu-driven programming
+- CRUD-style operations
 
 🔗 **Repository:**
-https://github.com/mr-dharmesh92/cpp-to-do-list-project
+
+<a href="https://github.com/mr-dharmesh92/cpp-to-do-list-project" target="_blank">
+View C++ To-Do List →
+</a>
 
 </td>
 
@@ -235,6 +258,10 @@ A growing collection of frontend experiments, responsive interfaces and web deve
 `HTML` `CSS` `JavaScript` `React`
 
 More projects coming soon 🚀
+
+<a href="https://github.com/mr-dharmesh92?tab=repositories" target="_blank">
+View All Repositories →
+</a>
 
 </td>
 
@@ -266,122 +293,3 @@ Database
 ├── MySQL
 ├── Data Modeling
 └── CRUD Operations
-```
-
----
-
-# 📚 Currently Learning
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Advanced_React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-
-</p>
-
-I'm currently focusing on improving my understanding of:
-
-* Full-stack application architecture
-* REST API development
-* Authentication and authorization
-* MongoDB database design
-* React state management
-* API integration
-* Deployment
-* Git and GitHub workflows
-
----
-
-# 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=mr-dharmesh92&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mr-dharmesh92&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mr-dharmesh92&theme=tokyonight&hide_border=true" width="70%"/>
-
-</div>
-
----
-
-# 🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/mr-dharmesh92/mr-dharmesh92/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="90%"/>
-
-</div>
-
----
-
-# 📈 3D Contribution Graph
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mr-dharmesh92/mr-dharmesh92/profile-3d-contrib/profile-3d-contrib/profile-night-rainbow.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mr-dharmesh92/mr-dharmesh92/profile-3d-contrib/profile-3d-contrib/profile-green.svg" />
-  <img src="https://raw.githubusercontent.com/mr-dharmesh92/mr-dharmesh92/profile-3d-contrib/profile-3d-contrib/profile-green.svg" alt="3D contribution graph" width="90%" />
-</picture>
-
-</div>
-
----
-
-# 🎯 My Development Goals
-
-```text
-2026
-
-✅ Learn modern frontend development
-✅ Build real-world projects
-✅ Work with React
-✅ Learn backend development
-✅ Work with databases
-🔄 Build more full-stack applications
-🔄 Improve API development
-🔄 Deploy production-ready projects
-🎯 Get a Full Stack Developer internship
-```
-
----
-
-# 🤝 Let's Connect
-
-<div align="center">
-
-I'm currently looking for **Full Stack Developer internships and entry-level opportunities** where I can learn, contribute and work on real-world applications.
-
-<br>
-
-<a href="https://www.linkedin.com/in/dharmesh-kumar-20h4" target="_blank">
-<img src="https://img.shields.io/badge/Let's%20Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:dharmeshkchaupal9263@gmail.com">
-<img src="https://img.shields.io/badge/Send%20Me%20an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br><br>
-
-**⭐ If you find my projects useful, consider giving them a star!**
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:2E9EF7&height=120&section=footer" width="100%"/>
-
-</div>
