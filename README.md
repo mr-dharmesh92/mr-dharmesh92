@@ -1,295 +1,101 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Hi,%20I'm%20Dharmesh%20Kumar&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Full%20Stack%20Developer%20%7C%20React%20%C2%B7%20Node.js%20%C2%B7%20MongoDB&descAlignY=52&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Dharmesh%20Kumar&fontSize=50&fontAlignY=35&animation=twinkling&fontColor=ffffff" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=2E9EF7&center=true&vCenter=true&width=650&lines=Building+modern+and+responsive+web+applications;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Turning+ideas+into+real+web+projects;Learning+Full+Stack+Development;Open+to+Full+Stack+Developer+Internships" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=BCA+Student;Aspiring+Full+Stack+Developer;React+%7C+Node.js+%7C+MongoDB;Always+Learning+New+Technologies" />
 
-<br><br>
+<br/>
 
-<a href="https://www.linkedin.com/in/dharmesh-kumar-20h4" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/dharmesh-kumar-20h4">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:dharmeshkchaupal9263@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail"/>
+</a>
+<a href="https://github.com/mr-dharmesh92">
+<img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=dharmeshkchaupal9263@gmail.com" target="_blank">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/mr-dharmesh92" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=mr-dharmesh92&label=Profile%20Views&color=2E9EF7&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=mr-dharmesh92&label=Profile%20Views&color=blue&style=flat" />
 
 </div>
 
 ---
 
-## 👋 About Me
-
-Hi, I'm **Dharmesh Kumar**, a BCA student and aspiring **Full Stack Developer** who enjoys building practical, modern and responsive web applications.
-
-I focus on creating complete web experiences, from designing clean user interfaces to developing backend APIs and connecting applications with databases.
+## 👨‍💻 About Me
 
 - 🎓 BCA Student
 - 💻 Aspiring Full Stack Developer
-- ⚛️ Working with React and modern frontend technologies
-- 🛠️ Building backend applications with Node.js and Express
-- 🗄️ Working with MongoDB and MySQL
-- 🚀 Building real-world web development projects
-- 📚 Continuously improving my development and problem-solving skills
-- 🎯 2026 Goal: Get a Full Stack Developer internship / entry-level opportunity
+- 🌱 Currently learning React, Node.js, Express.js and MongoDB
+- 🚀 Interested in building modern and responsive web applications
+- 🎯 Goal: Become a skilled Full Stack Developer in 2026
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💻 Frontend
+### Frontend
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 
-<p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
-</p>
+### Backend
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 
-### ⚙️ Backend
+### Database
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-<p>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-</p>
+### Programming Languages
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-### 🗄️ Database
+### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-<p>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
-
-### 💡 Programming Languages
-
-<p>
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-</p>
-
-### 🔧 Tools & Platforms
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-</p>
-
-### 🎨 Animation & UI
-
-<p>
-<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white"/>
-<img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black"/>
-<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white"/>
-</p>
+### Animation & UI
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)
 
 ---
 
-# 🚀 Featured Projects
-
-My projects are an important part of my development journey. I focus on building applications that demonstrate practical frontend, backend, database and problem-solving skills.
-
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-## 🛍️ Kids Store
-
-A modern e-commerce frontend for kids' products with responsive design, product browsing and an interactive user experience.
-
-**Tech Stack**
-
-`React` `Vite` `Tailwind CSS` `JavaScript`
-
-**Highlights**
-
-- Responsive e-commerce interface
-- Product listing and product details
-- React Router navigation
-- Reusable React components
-- Modern responsive UI
-- Shopping cart functionality
-- GitHub deployment
-
-🔗 **Repository:**
-
-<a href="https://github.com/mr-dharmesh92/kids-store" target="_blank">
-View Kids Store →
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-## 📱 Mobile Showroom Management System
-
-A full-stack application designed to manage mobile showroom operations with frontend, backend and database integration.
-
-**Tech Stack**
-
-`React` `Vite` `Tailwind CSS` `Node.js` `Express` `MongoDB`
-
-**Highlights**
-
-- Full-stack architecture
-- REST API integration
-- MongoDB database connectivity
-- Product management
-- Responsive dashboard
-- Backend API development
-- CRUD operations
-
-<a href="https://github.com/mr-dharmesh92" target="_blank">
-View GitHub Projects →
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-## 🧮 C++ Calculator
-
-A beginner-friendly calculator application built to strengthen programming fundamentals and problem-solving skills.
-
-**Tech Stack**
-
-`C++`
-
-**Concepts**
-
-- Functions
-- Operators
-- Conditional logic
-- User input
-- Basic programming logic
-
-🔗 **Repository:**
-
-<a href="https://github.com/mr-dharmesh92/cpp-calculator-project" target="_blank">
-View C++ Calculator →
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-## 🎯 C++ Number Guessing Game
-
-A simple interactive console application where users attempt to guess a randomly generated number.
-
-**Tech Stack**
-
-`C++`
-
-**Concepts**
-
-- Random number generation
-- Loops
-- Conditional statements
-- User interaction
-- Logical problem solving
-
-🔗 **Repository:**
-
-<a href="https://github.com/mr-dharmesh92/cpp-random-number-project" target="_blank">
-View Number Guessing Game →
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-## 📝 C++ To-Do List
-
-A simple task management application created to practice data handling and programming fundamentals.
-
-**Tech Stack**
-
-`C++`
-
-**Concepts**
-
-- Functions
-- Data handling
-- Loops
-- Menu-driven programming
-- CRUD-style operations
-
-🔗 **Repository:**
-
-<a href="https://github.com/mr-dharmesh92/cpp-to-do-list-project" target="_blank">
-View C++ To-Do List →
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-## 🌐 Web Development Projects
-
-A growing collection of frontend experiments, responsive interfaces and web development projects built while learning modern development technologies.
-
-**Technologies**
-
-`HTML` `CSS` `JavaScript` `React`
-
-More projects coming soon 🚀
-
-<a href="https://github.com/mr-dharmesh92?tab=repositories" target="_blank">
-View All Repositories →
-</a>
-
-</td>
-
-</tr>
-</table>
+## 🚀 Featured Projects
+
+| Project | Description | Repository |
+|---|---|---|
+| 🛍️ Kids Store | Kids Store web development project | [View Project](https://github.com/mr-dharmesh92/kids-store) |
+| 🍽️ One Bite Restaurant | Restaurant website project | [View Project](https://github.com/mr-dharmesh92/onebite-restaurant) |
+| 🧮 C++ Calculator | Calculator built using C++ | [View Project](https://github.com/mr-dharmesh92/cpp-calculator-project) |
+| 🎯 Number Guessing Game | C++ number guessing game | [View Project](https://github.com/mr-dharmesh92/cpp-random-number-project) |
+| 📝 C++ To-Do List | To-Do List project using C++ | [View Project](https://github.com/mr-dharmesh92/cpp-to-do-list-project) |
+| 🌐 Web Development Projects | Collection of web development projects | [View Repositories](https://github.com/mr-dharmesh92?tab=repositories) |
 
 ---
 
-# 🧩 What I Can Build
+## 💡 What I Can Build
 
 ```text
 Frontend Development
 ├── Responsive Websites
+├── Modern User Interfaces
 ├── React Applications
-├── E-commerce Interfaces
-├── Landing Pages
-├── Admin Dashboards
-└── Interactive UI
+└── Interactive Web Pages
 
 Backend Development
 ├── Node.js Applications
-├── Express REST APIs
-├── Authentication Systems
-├── CRUD Applications
-└── Database Integration
+├── Express.js APIs
+└── Server-side Logic
 
 Database
 ├── MongoDB
-├── MySQL
-├── Data Modeling
-└── CRUD Operations
+└── MySQL
